@@ -1,5 +1,5 @@
 # 🎙️ Talkie
-[Guía de Uso Rápido](file:///home/juan/Documentos/Dev/Apps/Vox2Text/README.md#4-uso-y-accesibilidad)
+[Guía de Uso Rápido](#4-uso-y-accesibilidad)
 
 **Talkie** es una aplicación web autohospedada diseñada para la transcripción accesible de archivos de audio MP3, grabaciones directas de voz y videos de YouTube a texto, junto con el post-procesamiento inteligente de notas. La aplicación procesa el audio de forma **100% local y privada** mediante Whisper.cpp (sea cargando un archivo local, grabando directamente desde el **micrófono** o pegando un enlace de **YouTube** a través de la robusta utilidad local **`yt-dlp`**), y luego permite estructurar y traducir la transcripción de manera ágil a través de la **API de Google Gemini (gemini-2.5-flash)** de forma segura bajo demanda.
 
