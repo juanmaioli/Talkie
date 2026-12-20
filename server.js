@@ -6,7 +6,6 @@ const path = require('path');
 const fs = require('fs');
 const { exec } = require('child_process');
 const https = require('https');
-const ytdl = require('@distube/ytdl-core');
 
 const app = express();
 const PORT = process.env.PORT || 3000;

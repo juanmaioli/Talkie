@@ -1,5 +1,5 @@
-# Usar la imagen base oficial de Node 22 en Alpine
-FROM node:22-alpine
+# Usar la imagen base oficial de Bun en Alpine
+FROM oven/bun:1-alpine
 
 # Definir variables de entorno para producción
 ENV NODE_ENV=production \
@@ -22,11 +22,11 @@ RUN apk add --no-cache \
     ca-certificates \
     libstdc++
 
-# Copiar archivos de definición de dependencias de Node.js
-COPY package*.json ./
+# Copiar archivos de definición de dependencias de Bun
+COPY package.json bun.lock ./
 
-# Instalar dependencias de producción de Node.js
-RUN npm ci --only=production
+# Instalar dependencias de producción con Bun
+RUN bun install --frozen-lockfile --production
 
 # Copiar todo el código de la aplicación (excluyendo lo declarado en .dockerignore)
 COPY . .
@@ -49,4 +49,4 @@ RUN mkdir -p uploads && chmod 777 uploads
 EXPOSE 3000
 
 # Ejecutar la aplicación en modo de inicio de producción
-CMD ["node", "server.js"]
+CMD ["bun", "server.js"]

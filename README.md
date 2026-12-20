@@ -40,7 +40,7 @@ La interfaz de usuario fue diseñada bajo estrictas directrices de **accesibilid
 Dado que la compilación y configuración del entorno ya se realizaron con éxito en tu equipo, solo necesitás conocer la estructura, el archivo `.env` y los comandos básicos de control.
 
 #### Requisitos del Sistema
-*   **Node.js** (v18 o superior).
+*   **Bun** (v1.0 o superior).
 *   **FFmpeg** (instalado para la conversión automática de MP3 a WAV).
 *   **yt-dlp** (instalado localmente en tu sistema para la extracción estable de YouTube, ej: `/home/juan/.local/share/bin/yt-dlp`).
 *   **Clave de API de Gemini:** Se requiere una `GEMINI_API_KEY` gratuita que podés obtener en [Google AI Studio](https://aistudio.google.com/api-keys).
@@ -57,10 +57,17 @@ GEMINI_API_KEY="TU_CLAVE_DE_API_AQUÍ"
 ```
 
 #### Instrucciones de Ejecución
-Para iniciar el servidor seguro local de desarrollo y acceder desde tu navegador, ejecutá en la raíz del proyecto:
+Para instalar dependencias (si hace falta) e iniciar el servidor seguro local, ejecutá en la raíz del proyecto:
 
 ```bash
-npm start
+bun install
+bun start
+```
+
+Para modo desarrollo con recarga automática:
+
+```bash
+bun dev
 ```
 
 Una vez ejecutado, abrí tu navegador y navegá de forma segura a:
@@ -89,7 +96,7 @@ https://localhost:8054
 
 ### 3. 🛠️ Arquitectura Técnica y Flujo
 
-La aplicación trabaja combinando la robustez de Node.js en el backend, la interactividad ágil en el frontend y el poder del procesamiento híbrido.
+La aplicación trabaja combinando la velocidad de Bun en el backend, la interactividad ágil en el frontend y el poder del procesamiento híbrido.
 
 ```mermaid
 graph TD
